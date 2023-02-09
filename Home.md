@@ -1,4 +1,6 @@
 Welcome to the lomap_en2a wiki!
 ## Minutes
 [#1](https://github.com/Arquisoft/lomap_en2a/wiki/2023-01-31-meeting)->First session (LAB1) <br>
-[#2](https://github.com/Arquisoft/lomap_en2a/wiki/2023-02-08-meeting)->Extra meeting - documentation assigment and first steps (Online)
+[#2](https://github.com/Arquisoft/lomap_en2a/wiki/2023-02-07-meeting)
+[#3](https://github.com/Arquisoft/lomap_en2a/wiki/2023-02-08-meeting)->Extra meeting - documentation assigment and first steps (Online)
+
