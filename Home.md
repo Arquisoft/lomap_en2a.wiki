@@ -6,10 +6,10 @@ Welcome to the lomap_en2a wiki!
 [#4](https://github.com/Arquisoft/lomap_en2a/wiki/2023-02-14-meeting)->Third session - (LAB3) 
 
 ## Architectural desitions (ARDs)
-### Map desitions
+### Map decisions
 [19/02/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Map-API) ARD to use Google Maps API and implement Adapter pattern
 
 ### Database Decitions
-
+[19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Data-Base) ARD to use MySQL
 
 
