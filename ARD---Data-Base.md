@@ -2,7 +2,7 @@
 
 <p>We are going to use the docker image of MySQL. The decision of this data base relies in several reasons below explained.</p>
 
-## Familiarity and easy to use.
+## Familiarity and easy to use
 <p>It is a relatively simple database, easy to learn, set up, and maintain. Some of us have already worked with it and we think that, for now, it is our best solution.</p>
 
 ## Scalable & Flexible
