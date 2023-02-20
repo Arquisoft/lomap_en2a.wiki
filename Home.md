@@ -13,4 +13,4 @@ Welcome to the lomap_en2a wiki!
 ### Database Decisions
 [19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Data-Base) ARD to use MySQL
 
-
+## Self Reports
