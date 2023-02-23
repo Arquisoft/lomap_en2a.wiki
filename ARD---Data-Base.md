@@ -1,15 +1,14 @@
-# Usage of MySQL
+# MySQL DataBase
 
-<p>We are going to use the docker image of MySQL. The decision of this data base relies in several reasons below explained.</p>
+## Problem
+Although with a database we store the information in a centralized way, this is necessary for performance reasons. We need a solution that allows us to respect the privacy of the users as much as possible, as well as store the data in a secure way. Apart from this, the solution must be reliable, scalable and flexible. For all this, we have chosen MySQL.
 
-## Familiarity and easy to use
-<p>It is a relatively simple database, easy to learn, set up, and maintain. Some of us have already worked with it and we think that, for now, it is our best solution.</p>
+## Advantages
+The fact of team members having familiarity with the data base has been a decisive advantage, but we also had into account:
+* Simplicity: it is a simple, intuitive and easy to work with DB.
+* Scalability and Flexibility: leaves open the door to potentially stored growing data.
+* Community support: as the solution is a well known DB, we count with the help of the software communnity to fix any kind of error or solve any doubt that we may have.
+* Secure and reliable:  it complies with ACID (Atomicity, Consistency, Isolation, and Durability) which ensures data integrity and consistency. Apart from that, it provides password encryption and secure transactions.
 
-## Scalable & Flexible
-<p>It allows scalability and flexibility to manage the growing data requirements efficiently. There are large applications, like WordPress, that stack terabytes of data and uses this database.</p>
-
-## Well known
-<p>It is a popular database system with millions of active installations. As a consequence, there is a lot of information about possible errors or questions that may arise during the development of the project. Also, having this amount of users assures us that availability is one of its major attributes.</p>
-
-## Secure & Reliable
-It is said to be reliable and secure, as it complies with ACID (Atomicity, Consistency, Isolation, and Durability) which ensures that data integrity and consistency won’t be affected, and also features control management that allows you to grant and revoke the users with ease. Apart from that, it provides password encryption and secure transactions.
+## Alternatives
+An alternative was MariaDB, since it is based on MySQL. Since both data bases are very similar and offer the same features, the alternative was discarded because of the familiarity with MySQL.
