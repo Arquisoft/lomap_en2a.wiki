@@ -7,6 +7,7 @@ Welcome to the lomap_en2a wiki!
 [#5](https://github.com/Arquisoft/lomap_en2a/wiki/19-2-23-Meeting)->Extra meeting - ARD taken in database and Map API (Online) <br>
 [#6](https://github.com/Arquisoft/lomap_en2a/wiki/2023-02-21-meeting)->Forth session - (LAB4) <br>
 [#7](https://github.com/Arquisoft/lomap_en2a/wiki/2023-2-28-meeting)->Fifth session - (LAB5) <br>
+[#8](https://github.com/Arquisoft/lomap_en2a/wiki/2023-03-07-meeting)->Sixth session - (LAB6) <br>
 
 ## Architectural decisions (ARDs)
 ### Map decisions
