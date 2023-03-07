@@ -16,6 +16,9 @@ Welcome to the lomap_en2a wiki!
 ### Database Decisions
 [19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Data-Base) ARD to use MySQL
 
+### UI desings
+[07/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/First-mock-up-of-the-application-UI) First mockUp
+
 ## Self Reports
 ### First deliverable - Documentation prototype
 [Adrián Vega UO282365 doc v0.1](https://github.com/Arquisoft/lomap_en2a/wiki/(UO282365)-Self-report-Adri%C3%A1n-Vega-doc-v0.1)<br>
