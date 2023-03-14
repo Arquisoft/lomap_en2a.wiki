@@ -9,6 +9,7 @@ Welcome to the lomap_en2a wiki!
 [#7](https://github.com/Arquisoft/lomap_en2a/wiki/2023-2-28-meeting)->Fifth session - (LAB5) <br>
 [#8](https://github.com/Arquisoft/lomap_en2a/wiki/2023-03-07-meeting)->Sixth session - (LAB6) <br>
 [#9](https://github.com/Arquisoft/lomap_en2a/wiki/07-03-23-Meeting)->Extra meeting - mockup UI and type consolidation <br>
+[#10](https://github.com/Arquisoft/lomap_en2a/wiki/14-03-23-Meeting)->Seventh session - (LAB7)<br>
 
 ## Architectural decisions (ARDs)
 ### Map decisions
