@@ -19,8 +19,9 @@ Welcome to the lomap_en2a wiki!
 ### Database Decisions
 [19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Data-Base) ARD to use MySQL
 
-### UI desings
+### UI
 [07/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/First-mock-up-of-the-application-UI) First mockUp
+[26/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-Use-of-ChakraUI) Use of ChackraUI as React component library
 
 ## Self Reports
 ### First deliverable - Documentation prototype
