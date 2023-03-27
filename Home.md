@@ -29,3 +29,6 @@ Welcome to the lomap_en2a wiki!
 [Pablo Argallero UO283216 doc v0.1](https://github.com/Arquisoft/lomap_en2a/wiki/(UO283216)-Pablo---self-report-lab-assigment-1---First-delivery-of-documentation)<br>
 [Patricia García UO282210 doc v0.1](https://github.com/Arquisoft/lomap_en2a/wiki/(UO282210)-Patricia-self-report.-1st-deliverable:-documentation.)<br>
 [Santiago Fernández UO283523 doc v0.1](https://github.com/Arquisoft/lomap_en2a/wiki/(UO283523)-1st-delivery-self-report)<br>
+
+### Second deliverable - Prototype
+[All reports in this issue](https://github.com/Arquisoft/lomap_en2a/issues/68)
