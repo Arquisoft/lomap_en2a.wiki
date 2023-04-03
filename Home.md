@@ -25,7 +25,7 @@ Welcome to the lomap_en2a wiki!
 [26/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-Use-of-ChakraUI) Use of ChackraUI as React component library
 
 ### Solid Pod Structure
-[03/04/23](https://github.com/Arquisoft/lomap_en2a/wiki/Solid-Pod-Structure)File directory hierarchy in pod <br>
+[03/04/23](https://github.com/Arquisoft/lomap_en2a/wiki/Solid-Pod-Structure) File directory hierarchy in pod <br>
 
 ## Self Reports
 ### First deliverable - Documentation prototype
