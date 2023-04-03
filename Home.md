@@ -24,6 +24,8 @@ Welcome to the lomap_en2a wiki!
 [07/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/First-mock-up-of-the-application-UI) First mockUp <br>
 [26/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-Use-of-ChakraUI) Use of ChackraUI as React component library
 
+### Solid Pod Structure
+
 ## Self Reports
 ### First deliverable - Documentation prototype
 [Adrián Vega UO282365 doc v0.1](https://github.com/Arquisoft/lomap_en2a/wiki/(UO282365)-Self-report-Adri%C3%A1n-Vega-doc-v0.1)<br>
