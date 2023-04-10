@@ -1,4 +1,4 @@
-# Not DB usage
+# No DB usage
 
 ## Problem
 When trying to launch the application from the rest api we encountered lots of problems: we were not able to keep the session authenticated and active once we made changes in the web app. Also, when granting access to the application to be able to append, write, read and control the user's pod, the access was given to the port of the webapp and not the one of the restapi, so problems of unathorized operations arised.
