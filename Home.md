@@ -18,15 +18,16 @@ Welcome to the lomap_en2a wiki!
 [19/02/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Map-API) ARD to use Google Maps API and implement Adapter pattern
 
 ### Database Decisions
-[19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Data-Base) ARD to use MySQL
+[19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Data-Base) ARD to use MySQL<br>
 [19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-Storing-user's-ID-in-DB) ARD to store the user's ID in DB
+[03/04/23]() ARD not DB usage
 
 ### UI
 [07/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/First-mock-up-of-the-application-UI) First mockUp <br>
-[26/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-Use-of-ChakraUI) Use of ChackraUI as React component library
+[26/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-Use-of-ChakraUI) ARD Use of ChackraUI as React component library
 
 ### Solid Pod Structure
-[03/04/23](https://github.com/Arquisoft/lomap_en2a/wiki/Solid-Pod-Structure) File directory hierarchy in pod <br>
+[03/04/23](https://github.com/Arquisoft/lomap_en2a/wiki/Solid-Pod-Structure) ARD File directory hierarchy in pod <br>
 
 ## Self Reports
 ### First deliverable - Documentation prototype
