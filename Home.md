@@ -38,3 +38,6 @@ Welcome to the lomap_en2a wiki!
 
 ### Second deliverable - Prototype
 [All reports in this issue](https://github.com/Arquisoft/lomap_en2a/issues/68)
+
+### Third deliverable - Protype enhancement + Documentation enhancement
+[All reports in this issue](https://github.com/Arquisoft/lomap_en2a/issues/116)
