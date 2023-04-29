@@ -23,7 +23,7 @@ Welcome to the lomap_en2a wiki!
 ### Database Decisions
 [19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD---Data-Base) ARD to use MySQL<br>
 [19/02/2023](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-Storing-user's-ID-in-DB) ARD to store the user's ID in DB<br>
-[03/04/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-not-Db-usage) ARD No DB usage
+[03/04/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-No-Db-usage) ARD No DB usage
 
 ### UI
 [07/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/First-mock-up-of-the-application-UI) First mockUp <br>
