@@ -26,7 +26,7 @@ Welcome to the lomap_en2a wiki!
 [03/04/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-No-Db-usage) ARD No DB usage
 
 ### UI
-[07/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/First-mock-up-of-the-application-UI) First mockUp <br>
+[07/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/First-mock-up-of-the-application-UI) ARD First mockUp <br>
 [26/03/23](https://github.com/Arquisoft/lomap_en2a/wiki/ARD-Use-of-ChakraUI) ARD Use of ChackraUI as React component library
 
 ### Solid Pod Structure
