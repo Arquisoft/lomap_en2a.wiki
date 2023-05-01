@@ -4,6 +4,7 @@ Need an structure that allows us to retrieve, add and delete information from th
 * General folder -> .../private/lomap/
 * Inventory folder -> .../private/lomap/inventory: contains a record of all the stored locations of the user.
 * Locations folder -> .../private/lomap/locations: contains subdirectories (one for each location stored) storing all the location data.
+* Locations images -> .../private/lomap/locations/locationId/images : Stores the images of the location.
 
 
 
